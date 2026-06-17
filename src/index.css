@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Estilos globales para las barras de scroll en toda la app */
+::-webkit-scrollbar {
+  width: 6px; /* Ancho de la barra vertical */
+  height: 6px; /* Alto de la barra horizontal (si hubiera) */
+}
+
+/* El fondo de la barra de scroll (el "caminito") */
+::-webkit-scrollbar-track {
+  background: transparent; /* ¡Adiós al fondo blanco feo! Se vuelve invisible */
+}
+
+/* La barrita que se mueve (el "indicador") */
+::-webkit-scrollbar-thumb {
+  background: #3f3f46; /* Color zinc-700 de Tailwind (u oscuro elegante) */
+  border-radius: 9999px; /* Completamente redondeada, sin flechas */
+}
+
+/* Cambia de color cuando el usuario pasa el mouse por encima */
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b; /* Color zinc-600 */
+}
+
+.bg-gradient {
+  @apply bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800 min-h-screen flex items-center justify-center p-4 text-white;
+}
